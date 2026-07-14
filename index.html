@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>電子鐘</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="clock-card">
+    <div class="top-row">
+      <button id="themeToggle" class="pill-btn" aria-label="切換主題">🌙</button>
+      <button id="formatToggle" class="pill-btn" aria-label="切換12/24小時制">24H</button>
+    </div>
+
+    <div class="time-display" id="time">
+      <span class="digits" id="hours">00</span>
+      <span class="colon">:</span>
+      <span class="digits" id="minutes">00</span>
+      <span class="colon">:</span>
+      <span class="digits" id="seconds">00</span>
+      <span class="meridiem" id="meridiem"></span>
+    </div>
+
+    <div class="date-display" id="date">2026年1月1日 星期一</div>
+
+    <div class="timezone-display" id="timezone"></div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
